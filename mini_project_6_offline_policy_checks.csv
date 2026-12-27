@@ -1,0 +1,23 @@
+control,fictional_case,expected,observed,assertion
+Inventory,Unique method/path pairs,5,5,PASS
+Inventory,Every row has authentication policy,True,True,PASS
+BOLA/BFLA,Own object,True,True,PASS
+BOLA/BFLA,Object not owned,False,False,PASS
+BOLA/BFLA,Staff role required,False,False,PASS
+BOLA/BFLA,Authorized staff,True,True,PASS
+BOLA/BFLA,Anonymous,False,False,PASS
+JWT,All verification checks satisfied,True,True,PASS
+JWT,Missing signature verification,False,False,PASS
+JWT,Unsupported algorithm,False,False,PASS
+JWT,Wrong audience,False,False,PASS
+JWT,Expired token,False,False,PASS
+JWT,Unexpected issuer,False,False,PASS
+Recovery,Recovery valid,True,True,PASS
+Recovery,Quota exhausted,False,False,PASS
+Recovery,Expired challenge,False,False,PASS
+Recovery,Unbound challenge,False,False,PASS
+Property authorization,Permitted profile fields,True,True,PASS
+Property authorization,Unknown field category,False,False,PASS
+Token permissions,All required permissions,True,True,PASS
+Token permissions,Missing granted scope,False,False,PASS
+Token permissions,Role restriction,False,False,PASS
